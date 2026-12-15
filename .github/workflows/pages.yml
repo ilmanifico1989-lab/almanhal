@@ -19,7 +19,7 @@ jobs:
     steps:
       - name: Download Almanhal package
         run: |
-          curl -L "https://drive.usercontent.google.com/download?id=1xgT6JXS2HmGz6x5V622L1eR_zKQqiUba&export=download&confirm=t" -o almanhal.zip
+          curl -L "https://drive.usercontent.google.com/download?id=1Ltw03GWqXB9E8VXvERjOXnIG16AVHUKR&export=download&confirm=t" -o almanhal.zip
           ls -lh almanhal.zip
           mkdir -p site
           unzip -q almanhal.zip -d site
