@@ -1,3 +1,3 @@
 # almanhal
 
-v31 leptis single background
+v32 leptis all pages trial
