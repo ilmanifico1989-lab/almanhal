@@ -1,3 +1,3 @@
 # almanhal
 
-v38 alif mudud row voice activities restored madd bigger
+v39 alif young enthusiastic Libyan voice all commands conn cases drawn options
