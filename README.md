@@ -1,3 +1,3 @@
 # almanhal
 
-v45 grade1 letters audit fix: kasra regenerated, madd natural pronunciation, word/activity/connection fixes, voice45 folders
+v46 grade1: connection sentences all letters, harakat previous-attempt fix, pronounce mic, static words row removed, kasra audit, jeem writing video removed, alif interface unified across grade1 subjects
