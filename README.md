@@ -1,3 +1,3 @@
 # almanhal
 
-v42 grade1 letters echo fix single Libyan voice activities beside slides greeting doors in lesson list writing strokes grade1 colours
+v43 grade1 letters audit: harakat display updates, three words per position all letters, writing positions work, unified large text, voices raised to -16 LUFS in voice43
