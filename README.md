@@ -1,3 +1,3 @@
 # almanhal
 
-v43 grade1 letters audit: harakat display updates, three words per position all letters, writing positions work, unified large text, voices raised to -16 LUFS in voice43
+v44 grade1 letters: child voice sample 2 (rumi) applied to all letter commands, harakat/madd and words, same Libyan texts, unified clear level -16 LUFS, new voice44 folders
