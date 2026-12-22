@@ -1,3 +1,3 @@
 # almanhal
 
-v35 alif voice activities on top elements back fix
+v36 alif activities from lesson elements pronunciation audit back easier
