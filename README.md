@@ -1,3 +1,3 @@
 # almanhal
 
-v37 alif writing without following pen finger only
+v38 alif mudud row voice activities restored madd bigger
