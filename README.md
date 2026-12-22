@@ -1,3 +1,3 @@
 # almanhal
 
-v32 leptis all pages trial
+v33 alif icons leptis all pages back step by step
