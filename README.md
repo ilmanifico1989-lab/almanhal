@@ -1,3 +1,3 @@
 # almanhal
 
-v46 grade1: connection sentences all letters, harakat previous-attempt fix, pronounce mic, static words row removed, kasra audit, jeem writing video removed, alif interface unified across grade1 subjects
+v47 grade1: alif interface unified across grade1 subjects home, doors, banner and lesson (v46 unified lesson deck only, subject home stayed unchanged)
