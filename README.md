@@ -1,3 +1,3 @@
 # almanhal
 
-v50 grade1: maths and english activities rebuilt from the arabic letter activities (pronunciation only, english words containing the letter, no connection activity, writing for both, haya ya batal greeting in all grade1 subjects, letter/number video and writing video for both), subject-specific extras kept
+v51 grade1: lesson presentations for maths (65), islamic (17, text only no images), english (48) and computer (14) under each lesson, light background, no living beings, no book-question solving, content from each lesson itself
