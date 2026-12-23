@@ -1,3 +1,3 @@
 # almanhal
 
-v48 grade1: v47 colour mixture reverted; letters page structure and colours copied to all grade1 subjects, function specific to each subject
+v49 grade1: alif lesson DOM copied element by element to all grade1 subjects (slides box, half-width activities button, activity cards, stage with tabs below content, alif colours inside), function specific to each subject
