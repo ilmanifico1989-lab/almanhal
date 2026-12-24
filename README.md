@@ -1,3 +1,3 @@
 # almanhal
 
-v57: grade2 visual in every part - arabic story scenes + pronouns by meaning + pictured words/options, maths place-value cells/arrays/fractions in every section/example/activity with pictured options, english grade2 pictured words/options, back/exit/more fix, over v56
+v58: grade2 mix with Instinct - unified stations read/learn/try/check in arabic/maths/islamic/english/quran, book page reference per lesson, maths manipulative +1/+10/+100 cubes, arabic sentence building by tapping, english dialogue role swap, quran recitation repeat 1/3/5/10, progress counter + instant feedback, large diacritised font, over v57
