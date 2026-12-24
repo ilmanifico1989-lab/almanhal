@@ -1,3 +1,3 @@
 # almanhal
 
-v56: grade 2 visual part - generated images arabic 16 + maths 80 (objects, family from behind, no faces), pronoun visual strip, maths lessons enriched full service (expanded explanation, see-it, remember, 6 activities each) over v55 grade 1 visual presentations
+v57: grade2 visual in every part - arabic story scenes + pronouns by meaning + pictured words/options, maths place-value cells/arrays/fractions in every section/example/activity with pictured options, english grade2 pictured words/options, back/exit/more fix, over v56
