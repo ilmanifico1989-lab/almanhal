@@ -1,3 +1,3 @@
 # almanhal
 
-v55: grade 1 visual presentations from NotebookLM under lessons (maths 1-20, islamic 17 clean versions, english 6 units, computer 5 decks) over v53 grade 2 lessons; removed one english slide with a teddy bear found in audit
+v56: grade 2 visual part - generated images arabic 16 + maths 80 (objects, family from behind, no faces), pronoun visual strip, maths lessons enriched full service (expanded explanation, see-it, remember, 6 activities each) over v55 grade 1 visual presentations
